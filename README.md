@@ -1,5 +1,7 @@
 # autofmt
 
+> This action has been archived. For similar workflows, see [area44/workflows](https://github.com/area44/workflows/).
+
 This GitHub Action provides a reusable Composite Action for fast JavaScript and TypeScript formatting using `oxfmt` (the Oxc formatter).
 
 ## Features
